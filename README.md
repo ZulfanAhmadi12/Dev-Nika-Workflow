@@ -12,7 +12,7 @@ A Claude Code plugin that packages a multi-role development workflow. Each role 
 
 Plus a `dev-nika-workflow:code-scout` subagent (Haiku, read-only) for cheap mechanical code search.
 
-The roles are user-invoked only (`disable-model-invocation: true`): Claude never starts a role on its own.
+The `implement` and `qa` roles are user-invoked only (`disable-model-invocation: true`): Claude never starts them on its own, so code changes always begin with the user. `lead`, `plan` and `review` may also be started by Claude when it judges a role is needed; a review still runs in a new session, never the implementer's.
 
 This repository is both the **marketplace** (`dev-nika-workflow-tools`) and the **plugin** (`dev-nika-workflow`).
 

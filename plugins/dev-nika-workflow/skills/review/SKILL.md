@@ -2,7 +2,6 @@
 name: review
 description: Dev-Nika-Workflow reviewer — independently review one plan's implementation against the plan, the contracts and the project rules, then write the review file with a verdict.
 argument-hint: "<plan number, e.g. 019>"
-disable-model-invocation: true
 ---
 
 # Reviewer

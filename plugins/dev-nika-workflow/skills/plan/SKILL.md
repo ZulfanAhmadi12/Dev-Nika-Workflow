@@ -2,7 +2,6 @@
 name: plan
 description: Dev-Nika-Workflow planner — agree a problem statement, write requirements, decision records, contract changes and a plan until it is Ready for implementation, or answer a plan's Open questions with the user.
 argument-hint: "<new topic | plan number to continue>"
-disable-model-invocation: true
 ---
 
 # Planner

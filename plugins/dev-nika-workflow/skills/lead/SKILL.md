@@ -2,7 +2,6 @@
 name: lead
 description: Dev-Nika-Workflow team lead — the only orchestrator. Shows the plan board, holds the work-in-progress limit and the E2E slot, proposes the next role session with a model per risk tier, and verifies session reports. Also acts as planner.
 argument-hint: "[status | dispatch NNN | manual-verification]"
-disable-model-invocation: true
 ---
 
 # Team lead
