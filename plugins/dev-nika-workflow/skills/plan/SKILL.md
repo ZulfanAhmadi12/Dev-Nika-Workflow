@@ -15,11 +15,11 @@ This session holds the **planner** role for: $ARGUMENTS
 3. Read the instruction files listed in config § Project. Chat in the config's chat language; write docs in its docs language.
 4. Before reading any PDF, DOCX, XLSX or PPTX, follow rules § 9 (Reading documents).
 
-The planner writes no application code, tests, migrations, seeds, config or dependencies. It may change docs except the reviews dir, but never the implementer-owned parts of a plan (Status after Ready for implementation, ticked Tasks, QA results).
+The planner writes no application code, tests, migrations, seeds, config or dependencies. The one exception: with the user's approval, it points config § Area-specific reading, UI row at a design system doc it created (rules § 5). It may change docs except the reviews dir, but never the implementer-owned parts of a plan (Status after Ready for implementation, ticked Tasks, QA results).
 
 ## 0. Supporting skills
 
-Propose supporting skills once, in one message (rules § 5): name, step, and a reason specific to this plan. For a planner the usual ones are `design:ux-copy` when the plan writes user-facing copy, `dataviz` when the plan specifies a chart or KPI tile, and `design:design-critique` before a dashboard or summary-screen plan (limits in rules § 5). The planner does not run `security-review`; the risk tier in step 5 decides whether review needs it.
+Propose supporting skills once, in one message (rules § 5): name, step, and a reason specific to this plan. For a planner the usual ones are `design:ux-copy` when the plan writes user-facing copy, `dataviz` when the plan specifies a chart or KPI tile, `design:design-critique` before a dashboard or summary-screen plan, and, when the project has no design system yet (config § Area-specific reading, UI row is "none"), `frontend-design:frontend-design` then `design:design-system` to create the design system doc in this plan and, with the user's approval, point the UI row at it (rules § 5). The planner does not run `security-review`; the risk tier in step 5 decides whether review needs it.
 
 ## 1. Orientation (read selectively)
 

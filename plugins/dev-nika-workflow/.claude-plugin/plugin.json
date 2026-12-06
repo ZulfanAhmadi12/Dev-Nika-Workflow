@@ -1,13 +1,13 @@
 {
   "name": "dev-nika-workflow",
   "displayName": "Dev-Nika-Workflow",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "description": "Multi-role development workflow: a team lead coordinates, a planner writes plans and contracts, an implementer builds with per-plan permission, an independent reviewer reviews, and QA verifies. Configured per project through .claude/workflow.md.",
   "author": {
     "name": "Zulfan Ahmadi"
   },
-  "homepage": "https://github.com/ZulfanAhmadi12/dev-Claude-Workflow",
-  "repository": "https://github.com/ZulfanAhmadi12/dev-Claude-Workflow",
+  "homepage": "https://github.com/ZulfanAhmadi12/Dev-Nika-Workflow",
+  "repository": "https://github.com/ZulfanAhmadi12/Dev-Nika-Workflow",
   "license": "MIT",
   "keywords": ["workflow", "planning", "code-review", "qa", "multi-session", "roles"]
 }

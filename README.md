@@ -69,11 +69,14 @@ The source of truth is [`references/workflow-rules.md` § 5](plugins/dev-nika-wo
 | Plan | `design:ux-copy` | The plan writes user-facing copy (labels, errors, empty states, confirmations) |
 | Plan | `dataviz` | The plan specifies a chart, KPI tile or other data visualization |
 | Plan | `design:design-critique` | Before a dashboard or summary-screen plan |
+| Plan | `frontend-design:frontend-design` | The project has no design system yet: the first UI plan picks the visual direction |
+| Plan | `design:design-system` | Right after `frontend-design`: turn that direction into the project's design system doc |
 | Implement | `superpowers:test-driven-development` | Bug fixes, regression tests that must fail first, security acceptance criteria |
 | Implement | `superpowers:systematic-debugging` | Mid-way, when a test fails and the root cause is unclear after one check |
 | Implement | `superpowers:verification-before-completion` | Before claiming gate 2 (Implementation done) |
 | Implement | `code-review` | Before hand-off, for tier B plans and tier C changes |
 | Implement | `dataviz` | Before writing chart or KPI-tile code |
+| Implement | `frontend-design:frontend-design` | Before writing new or reshaped UI (restraint rules only; the design system wins) |
 | Review | `code-review` | First pass for tier A (tier B: the implementer already ran it); level chosen from size and risk |
 | Review | `security-review` | Tier A, or a B plan raised to A because the range touches tier A areas |
 | Review | `design:accessibility-review` | The range changes screens or interactive components |
@@ -83,7 +86,7 @@ The source of truth is [`references/workflow-rules.md` § 5](plugins/dev-nika-wo
 | QA | `superpowers:verification-before-completion` | Before claiming QA passed |
 | QA | `superpowers:systematic-debugging` | Mid-way, when a scenario fails and the root cause is unclear |
 
-For `dataviz` and `design:design-critique`, the project's design system always wins: the skill's own palette is not used, and critique grades are translated into the review's severity scale ([rules § 5](plugins/dev-nika-workflow/references/workflow-rules.md#5-supporting-skills-only-with-user-approval)).
+For `dataviz`, `design:design-critique` and `frontend-design:frontend-design`, the project's design system always wins: the skill's own palette is not used, critique grades are translated into the review's severity scale, and `frontend-design` sets a direction only where the project has none. In that case the first UI plan creates a design system doc and, with your approval, makes it the project's UI authority in `.claude/workflow.md` ([rules § 5](plugins/dev-nika-workflow/references/workflow-rules.md#5-supporting-skills-only-with-user-approval)).
 
 The lead proposes no supporting skills of its own; each dispatched session proposes its own.
 
@@ -95,6 +98,7 @@ Dev-Nika-Workflow does **not** bundle any of these skills. Checked on the comput
 |---|---|---|
 | `superpowers:*` | The **Superpowers** plugin (`superpowers`) | Installed as `superpowers@synced`, i.e. synced from claude.ai (Anthropic Directory). No CLI marketplace name was shown, so no install command is given here: find it in the Anthropic Directory on claude.ai or with `/plugin` in Claude Code. |
 | `design:*` | The **Design** plugin (`design`) | Installed as `design@synced`, same as above. |
+| `frontend-design:*` | The **Frontend Design** plugin (`frontend-design`) | From Anthropic's official marketplace (`claude-plugins-official`), seen in the session's skill list as `frontend-design:frontend-design`. Install it with `/plugin` in Claude Code. |
 | `code-review`, `security-review`, `dataviz` | Built into Claude Code (no plugin) | Present without a namespace in the session's skill list (`dataviz` is loaded from Claude Code's bundled skills, seen in 2.1.309). |
 
 Do not confuse the built-in `code-review` with `engineering:code-review` from the Engineering plugin; Dev-Nika-Workflow means the built-in one.

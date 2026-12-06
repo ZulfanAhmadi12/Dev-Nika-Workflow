@@ -28,7 +28,8 @@ After reading the plan (step 1) and before writing code, propose supporting skil
 - `superpowers:systematic-debugging`: proposed mid-way, when a test fails and the root cause is unclear;
 - `superpowers:verification-before-completion`: before claiming gate 2;
 - `code-review`: before hand-off for tier B plans and tier C changes (rule 9);
-- `dataviz`: before writing chart or KPI-tile code, with the palette taken from the project's design system (rules § 5).
+- `dataviz`: before writing chart or KPI-tile code, with the palette taken from the project's design system (rules § 5);
+- `frontend-design:frontend-design`: before writing new or reshaped UI; use only its restraint rules, and follow the project's design system (or the plan's recorded direction) over the skill (rules § 5).
 
 Use only the approved ones. Without approval, do the same steps by hand.
 
