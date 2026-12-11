@@ -64,13 +64,13 @@ This project uses the Dev-Nika-Workflow plugin; its config is `.claude/workflow.
 
 ## 6. Optional: share with teammates
 
-The plugin is published at `ZulfanAhmadi12/dev-Claude-Workflow` (README.md, "Install"). Add this to the project's `.claude/settings.json` so Claude Code offers the marketplace and plugin to everyone who opens the project:
+The plugin is published at `ZulfanAhmadi12/Dev-Nika-Workflow` (README.md, "Install"). Add this to the project's `.claude/settings.json` so Claude Code offers the marketplace and plugin to everyone who opens the project:
 
 ```json
 {
   "extraKnownMarketplaces": {
     "dev-nika-workflow-tools": {
-      "source": { "source": "github", "repo": "ZulfanAhmadi12/dev-Claude-Workflow" }
+      "source": { "source": "github", "repo": "ZulfanAhmadi12/Dev-Nika-Workflow" }
     }
   },
   "enabledPlugins": {

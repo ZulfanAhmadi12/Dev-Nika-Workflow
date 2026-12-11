@@ -114,14 +114,14 @@ These conflict with plan files, role separation or Dev-Nika-Workflow's git rules
 Inside Claude Code:
 
 ```
-/plugin marketplace add ZulfanAhmadi12/dev-Claude-Workflow
+/plugin marketplace add ZulfanAhmadi12/Dev-Nika-Workflow
 /plugin install dev-nika-workflow@dev-nika-workflow-tools
 ```
 
 Or from a terminal:
 
 ```bash
-claude plugin marketplace add ZulfanAhmadi12/dev-Claude-Workflow
+claude plugin marketplace add ZulfanAhmadi12/Dev-Nika-Workflow
 ```
 
 ```bash
