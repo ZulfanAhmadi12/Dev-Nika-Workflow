@@ -51,7 +51,7 @@ Where Markdown conversions of non-text files (PDF, DOCX, XLSX, PPTX) are stored,
 
 - Storage: <e.g. next to the original, same name with .md | docs/converted/>
 - Converter: <e.g. markitdown; pandoc for DOCX; pdftotext for text PDFs>
-- Install note: <e.g. "uv tool install markitdown", or none>
+- Setup note: <how the converter is obtained, or none>
 
 ## Risk tier A
 
@@ -75,9 +75,9 @@ A plan is tier A if it touches any of these. Everything else is tier B (or C for
 ## Commands
 
 Run from: <repo root, or a sub-folder>
-Package manager: <e.g. bun | npm | pnpm | uv | cargo> — <any rule, e.g. "never use npm">
+Package manager: <name> — <any rule, e.g. "use only this package manager">
 
-- Install: <command>
+- Dependencies: <command>
 - Dev server(s): <command and ports>
 - Lint: <command>
 - Type-check: <command or n/a>
@@ -98,7 +98,7 @@ Gate order for implementer and QA: <e.g. lint → type-check → test → build>
 ## E2E environment
 
 - Shared dev environment the E2E slot protects: <e.g. the dev database myapp_dev>
-- Reset command (the only reset sessions may run, and only while holding the E2E slot): <e.g. bun run db:dev:e2e:reset, or none>
+- Reset command (the only reset sessions may run, and only while holding the E2E slot): <the project's reset command, or none>
 - Run mode for E2E: <e.g. "set USE_MOCK=false, restart the dev server">
 - Where the E2E slot queue is recorded: <e.g. Current status file, section "E2E slot">
 - Test data rule: <e.g. "synthetic data only; never read real employee data">

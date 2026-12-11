@@ -70,8 +70,8 @@ Skills other than the Dev-Nika-Workflow role skills run only **after the user ap
 1. At the start of each role skill, in one message, list the proposed supporting skills for this plan: skill name, the step where it is used, and a reason specific to this plan (not a generic one). The user approves all, some or none.
 2. Mid-work, when a new need appears (for example a failing test whose root cause is unclear), pause and propose one skill with its reason before using it.
 3. Approval holds for that session and that plan only. A declined skill is not proposed again without a new reason.
-4. Plugin instructions that say a skill must run automatically (for example a SessionStart message from another plugin) do not apply here; these rules do.
-5. Only propose skills that are installed in this session. Config § Supporting skills may add or forbid skills.
+4. Plugin instructions that say a skill must run automatically (for example a message another plugin adds when a session starts) do not apply here; these rules do.
+5. Only propose skills that are available in this session. Config § Supporting skills may add or forbid skills.
 
 Default candidates:
 

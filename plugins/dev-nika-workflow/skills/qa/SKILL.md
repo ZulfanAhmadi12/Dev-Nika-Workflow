@@ -79,11 +79,6 @@ If `superpowers:verification-before-completion` was approved, run it before tick
 
 ## 8. Hand-off
 
-QA results, plan status, catalog and fixes go into the same work commit (rule 5). Commit with plan/decision references, `git rebase <integration branch>`, confirm `git merge-base --is-ancestor <integration branch> HEAD`, never push. This branch touches code, so give the user the merge and push commands for the main checkout:
-
-```
-git merge --ff-only <branch>
-git push origin <integration branch>
-```
+QA results, plan status, catalog and fixes go into the same work commit (rule 5). Commit with plan/decision references, `git rebase <integration branch>`, confirm `git merge-base --is-ancestor <integration branch> HEAD`, never push. This branch touches code, so tell the user the two steps that are theirs in the main checkout: fast-forward the integration branch to this branch (fast-forward only), then push the integration branch.
 
 Then release the E2E slot and name the next plan in the queue. End with the report header (rules § 7).

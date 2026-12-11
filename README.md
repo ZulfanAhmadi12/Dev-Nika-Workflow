@@ -140,7 +140,7 @@ To have a project offer the plugin to everyone who opens it, declare the marketp
 
 ## Updates and versions
 
-`plugins/dev-nika-workflow/.claude-plugin/plugin.json` has a `version` (currently `0.2.0`). Installed copies stay on the cached version until that number changes, so **every release must bump `version`** (semver: patch for wording fixes, minor for new rules or skills, major for changes that break existing project configs). Pushing commits without a bump does not reach users.
+`plugins/dev-nika-workflow/.claude-plugin/plugin.json` has a `version` (currently `0.4.1`). Installed copies stay on the cached version until that number changes, so **every release must bump `version`** (semver: patch for wording fixes, minor for new rules or skills, major for changes that break existing project configs). Pushing commits without a bump does not reach users.
 
 To pick up a new release:
 
