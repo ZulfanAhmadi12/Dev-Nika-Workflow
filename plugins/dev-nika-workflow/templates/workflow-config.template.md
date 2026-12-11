@@ -90,16 +90,16 @@ Gate order for implementer and QA: <e.g. lint → type-check → test → build>
 
 ## Test isolation
 
-- Test database rule: <e.g. "tests force DATABASE_URL to myapp_test; never run tests in a way that skips tests/setup-env.ts" or n/a>
-- Per-plan test database for implementer: <e.g. TEST_DATABASE_NAME=myapp_test_p<NNN>>
-- Per-review test database for reviewer: <e.g. TEST_DATABASE_NAME=myapp_test_review_<NNN>>
+- Test database rule: <e.g. "tests always use the test database myapp_test; never skip the test setup file" or n/a>
+- Per-plan test database for implementer: <e.g. a database named myapp_test_p<NNN>>
+- Per-review test database for reviewer: <e.g. a database named myapp_test_review_<NNN>>
 - Other test conventions sessions must know: <e.g. "DOM tests must be .tsx", or none>
 
 ## E2E environment
 
 - Shared dev environment the E2E slot protects: <e.g. the dev database myapp_dev>
 - Reset command (the only reset sessions may run, and only while holding the E2E slot): <the project's reset command, or none>
-- Run mode for E2E: <e.g. "set USE_MOCK=false, restart the dev server">
+- Run mode for E2E: <e.g. "turn mock data off, restart the dev server">
 - Where the E2E slot queue is recorded: <e.g. Current status file, section "E2E slot">
 - Test data rule: <e.g. "synthetic data only; never read real employee data">
 

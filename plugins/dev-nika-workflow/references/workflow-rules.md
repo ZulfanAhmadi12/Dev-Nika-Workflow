@@ -144,7 +144,7 @@ Before reading a non-text file (PDF, DOCX, XLSX, PPTX):
 2. If it is a one-off read, read only the pages or sections needed (search first, then read the range).
 3. If meaning depends on visuals (scanned PDFs without a text layer, charts, diagrams, layout, design mockups), read the original pages directly. Correctness beats cost.
 4. Send reads of more than ~20 pages, or large logs, to a subagent that returns a summary, so the main session's context stays small.
-5. Prefer a CLI converter over adding an MCP server. MCP tool definitions occupy context on every turn even when unused.
+5. Prefer a command-line converter over adding a tool server; tool definitions occupy context on every turn even when unused.
 
 ## 10. Definition of Done
 

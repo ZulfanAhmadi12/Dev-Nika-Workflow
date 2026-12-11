@@ -44,7 +44,7 @@ fixture.
 
 Direct answer first, then the evidence:
 
-- Give every location as `path/to/file.ts:123` so it is clickable.
+- Give every location as `path/to/file:123` so it is clickable.
 - Quote only the few lines that carry the answer.
 - Explain how the pieces connect: what calls what, where the entry point is.
 - Point out matches that could mislead: similarly named symbols, stale copies, a
